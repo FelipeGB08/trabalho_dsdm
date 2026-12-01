@@ -106,10 +106,12 @@ form.addEventListener("submit", (evento) => {
   };
 
   reservas.push(reserva);
-  salvar();
+  const persistida = salvar();
   renderizar();
   form.reset();
-  mensagem.textContent = `Reserva de ${reserva.nome} adicionada.`;
+  mensagem.textContent = persistida
+    ? `Reserva de ${reserva.nome} adicionada.`
+    : `Reserva de ${reserva.nome} adicionada nesta página, mas não foi salva no navegador.`;
 });
 
 lista.addEventListener("click", (evento) => {
@@ -119,11 +121,13 @@ lista.addEventListener("click", (evento) => {
   const id = Number(botao.dataset.excluirId);
   const reserva = reservas.find((item) => item.id === id);
   reservas = reservas.filter((item) => item.id !== id);
-  salvar();
+  const persistida = salvar();
   renderizar();
-  mensagem.textContent = reserva
-    ? `Reserva de ${reserva.nome} excluída.`
-    : "Reserva excluída.";
+  mensagem.textContent = !persistida
+    ? "A reserva saiu desta página, mas não foi possível atualizar o armazenamento do navegador."
+    : reserva
+      ? `Reserva de ${reserva.nome} excluída.`
+      : "Reserva excluída.";
 });
 
 renderizar();

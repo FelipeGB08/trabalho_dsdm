@@ -26,3 +26,11 @@ Foi utilizado ChatGPT/Codex como apoio para interpretar o enunciado e elaborar a
 - Os blocos e as capacidades dos laboratórios são valores ilustrativos; substituir por dados reais se estiverem disponíveis.
 - `prints/etapa*.png` são relatórios visuais ilustrativos, identificados como tal, e não capturas de tela do navegador.
 - As reservas ficam no `localStorage` do navegador usado para abrir a página.
+
+## Base para a próxima implementação
+
+- A interface usa os IDs `form-reserva`, `lista-reservas` e `mensagem` como pontos de integração.
+- O modelo de reserva é `{ id, nome, email, laboratorio, data, horario, observacoes }`.
+- A chave local atual é `agendalab_reservas`; leitura e gravação ficam centralizadas em `carregar()` e `salvar()` em `js/app.js`.
+- A próxima etapa pode substituir essa camada de armazenamento mantendo o modelo e a função `renderizar()`.
+- Não há dependências externas nem backend nesta base.
