@@ -1,0 +1,379 @@
+:root {
+  --cor-principal: #245b49;
+  --cor-principal-escura: #173f34;
+  --cor-fundo: #f4f3ed;
+  --cor-superficie: #ffffff;
+  --cor-texto: #202b27;
+  --cor-texto-suave: #53615b;
+  --cor-borda: #d8ded9;
+  --espaco: 1rem;
+  --raio: 1rem;
+  --sombra-cartao: 0 0.45rem 1.5rem rgb(28 49 40 / 8%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #d28b2f;
+  outline-offset: 3px;
+}
+
+.pular-conteudo {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 2;
+  padding: 0.75rem 1rem;
+  transform: translateY(-160%);
+  background: var(--cor-superficie);
+  color: var(--cor-principal-escura);
+}
+
+.pular-conteudo:focus {
+  transform: translateY(0);
+}
+
+.largura-pagina {
+  width: min(100% - 2rem, 68.75rem);
+  margin-inline: auto;
+}
+
+.cabecalho {
+  padding-block: 2rem;
+  background: var(--cor-principal-escura);
+  color: #fff;
+}
+
+.cabecalho__interno {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.cabecalho h1 {
+  margin-block: 0.15rem 0.35rem;
+  font-size: clamp(2.25rem, 8vw, 3.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.cabecalho p {
+  max-width: 38rem;
+  color: #e3eee8;
+}
+
+.cabecalho .marca,
+.sobretitulo {
+  color: #d0e4d8;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.link-reserva,
+.navegacao a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  border-radius: 0.65rem;
+  padding: 0.65rem 0.9rem;
+  color: inherit;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.link-reserva {
+  background: #f4d39a;
+  color: #26372f;
+}
+
+.navegacao {
+  padding-block: 0.75rem;
+}
+
+.navegacao ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.navegacao a {
+  color: var(--cor-principal-escura);
+}
+
+.navegacao a:hover,
+.navegacao a:focus-visible {
+  background: #e4e9e2;
+  text-decoration: underline;
+}
+
+main {
+  padding-block: 1rem 3rem;
+}
+
+main section {
+  margin-block: 1.5rem 3.5rem;
+  scroll-margin-top: 1rem;
+}
+
+.cabecalho-secao {
+  margin-bottom: 1.25rem;
+}
+
+.cabecalho-secao .sobretitulo {
+  margin-bottom: 0.25rem;
+  color: var(--cor-principal);
+}
+
+h2 {
+  margin-bottom: 0.35rem;
+  font-size: clamp(1.6rem, 5vw, 2.1rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.cabecalho-secao > p:last-child,
+.secao-sobre p {
+  color: var(--cor-texto-suave);
+}
+
+.grade-laboratorios {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--espaco);
+}
+
+.cartao-laboratorio {
+  overflow: hidden;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  box-shadow: var(--sombra-cartao);
+}
+
+.cartao-laboratorio img {
+  width: 100%;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+  background: #e9eee8;
+}
+
+.cartao-laboratorio__conteudo {
+  padding: 1rem 1.1rem 1.15rem;
+}
+
+.cartao-laboratorio h3 {
+  margin-bottom: 0.4rem;
+  color: var(--cor-principal-escura);
+  font-size: 1.25rem;
+}
+
+.cartao-laboratorio p + p {
+  margin-top: 0.15rem;
+}
+
+.secao-reserva,
+.secao-reservas,
+.secao-sobre {
+  border-radius: var(--raio);
+  padding: clamp(1rem, 4vw, 2rem);
+  background: var(--cor-superficie);
+  box-shadow: var(--sombra-cartao);
+}
+
+fieldset {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+}
+
+legend {
+  margin-bottom: 0.8rem;
+  color: var(--cor-texto-suave);
+  font-weight: 650;
+}
+
+.grade-formulario {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 650;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid #89978f;
+  border-radius: 0.6rem;
+  padding: 0.65rem 0.75rem;
+  background: #fff;
+  color: var(--cor-texto);
+}
+
+.campo textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.botao-principal,
+.botao-excluir {
+  min-height: 48px;
+  border: 0;
+  border-radius: 0.65rem;
+  padding: 0.7rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.botao-principal {
+  margin-top: 1rem;
+  background: var(--cor-principal);
+  color: #fff;
+}
+
+.botao-principal:hover {
+  background: var(--cor-principal-escura);
+}
+
+.mensagem {
+  min-height: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--cor-principal-escura);
+  font-weight: 650;
+}
+
+.lista-reservas {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.reserva-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: #fbfcfa;
+}
+
+.reserva-item h3 {
+  margin-bottom: 0.2rem;
+  color: var(--cor-principal-escura);
+}
+
+.reserva-item p + p {
+  margin-top: 0.15rem;
+}
+
+.botao-excluir {
+  background: #f8e7e2;
+  color: #782e20;
+}
+
+.botao-excluir:hover {
+  background: #f1d4ca;
+}
+
+.secao-sobre {
+  border-left: 5px solid var(--cor-principal);
+}
+
+.rodape {
+  padding-block: 1.5rem;
+  background: var(--cor-principal-escura);
+  color: #fff;
+}
+
+.rodape p + p {
+  margin-top: 0.4rem;
+  color: #e3eee8;
+}
+
+@media (min-width: 600px) {
+  .cabecalho__interno {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .grade-formulario {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .campo--inteiro {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 768px) {
+  .grade-laboratorios {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reserva-item {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1024px) {
+  .navegacao ul {
+    flex-wrap: nowrap;
+  }
+
+  .grade-laboratorios {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

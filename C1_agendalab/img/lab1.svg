@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">LAB1</title>
+  <desc id="descricao">Sala com quadro branco e quatro computadores sobre mesas individuais.</desc>
+  <rect width="720" height="400" fill="#f4eee2"/>
+  <rect x="42" y="35" width="636" height="330" rx="18" fill="#fffdf8" stroke="#8c7763" stroke-width="4"/>
+  <rect x="244" y="66" width="232" height="88" rx="8" fill="#e7f0eb" stroke="#4f7968" stroke-width="4"/>
+  <line x1="266" y1="98" x2="450" y2="98" stroke="#4f7968" stroke-width="5"/>
+  <line x1="266" y1="121" x2="414" y2="121" stroke="#4f7968" stroke-width="5"/>
+  <g fill="#d9c6a9" stroke="#806b55" stroke-width="4">
+    <rect x="82" y="228" width="230" height="22" rx="6"/>
+    <rect x="408" y="228" width="230" height="22" rx="6"/>
+    <line x1="112" y1="251" x2="112" y2="318"/>
+    <line x1="282" y1="251" x2="282" y2="318"/>
+    <line x1="438" y1="251" x2="438" y2="318"/>
+    <line x1="608" y1="251" x2="608" y2="318"/>
+  </g>
+  <g fill="#365b70" stroke="#203c4c" stroke-width="4">
+    <rect x="124" y="173" width="70" height="48" rx="5"/>
+    <rect x="214" y="173" width="70" height="48" rx="5"/>
+    <rect x="434" y="173" width="70" height="48" rx="5"/>
+    <rect x="524" y="173" width="70" height="48" rx="5"/>
+  </g>
+  <g fill="#f1c56d">
+    <circle cx="159" cy="197" r="7"/>
+    <circle cx="249" cy="197" r="7"/>
+    <circle cx="469" cy="197" r="7"/>
+    <circle cx="559" cy="197" r="7"/>
+  </g>
+  <text x="360" y="346" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#42372f">Estações individuais de estudo</text>
+</svg>
