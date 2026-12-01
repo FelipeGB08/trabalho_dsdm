@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgendaLab: reserva de laboratórios</title>
+</head>
+<body>
+  <header>
+    <h1>AgendaLab</h1>
+    <p>Consulte os laboratórios disponíveis e solicite um horário de estudo.</p>
+  </header>
+
+  <nav aria-label="Navegação principal">
+    <ul>
+      <li><a href="#laboratorios">Laboratórios</a></li>
+      <li><a href="#reserva">Reservar horário</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="laboratorios" aria-labelledby="titulo-laboratorios">
+      <h2 id="titulo-laboratorios">Laboratórios</h2>
+
+      <article aria-labelledby="titulo-lab1">
+        <h3 id="titulo-lab1">LAB1</h3>
+        <img src="img/lab1.svg" alt="Ilustração do LAB1 com quatro computadores organizados em mesas diante de um quadro branco." width="720" height="400">
+        <p>Localização: Bloco A.</p>
+        <p>Capacidade: 20 computadores.</p>
+      </article>
+
+      <article aria-labelledby="titulo-lab2">
+        <h3 id="titulo-lab2">LAB2</h3>
+        <img src="img/lab2.svg" alt="Ilustração do LAB2 com mesas em grupo, computadores e uma área central para colaboração." width="720" height="400">
+        <p>Localização: Bloco B.</p>
+        <p>Capacidade: 24 computadores.</p>
+      </article>
+
+      <article aria-labelledby="titulo-lab3">
+        <h3 id="titulo-lab3">LAB3</h3>
+        <img src="img/lab3.svg" alt="Ilustração do LAB3 com bancadas de trabalho, computadores e armários de equipamentos." width="720" height="400">
+        <p>Localização: Bloco C.</p>
+        <p>Capacidade: 18 computadores.</p>
+      </article>
+    </section>
+
+    <section id="reserva" aria-labelledby="titulo-reserva">
+      <h2 id="titulo-reserva">Reservar horário</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Dados da reserva</legend>
+
+          <p>
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+          </p>
+
+          <p>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </p>
+
+          <p>
+            <label for="laboratorio">Laboratório</label>
+            <select id="laboratorio" name="laboratorio" required>
+              <option value="" disabled selected>Selecione</option>
+              <option value="LAB1">LAB1</option>
+              <option value="LAB2">LAB2</option>
+              <option value="LAB3">LAB3</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="data">Data</label>
+            <input type="date" id="data" name="data" required>
+          </p>
+
+          <p>
+            <label for="horario">Horário de início</label>
+            <select id="horario" name="horario" required>
+              <option value="" disabled selected>Selecione</option>
+              <option value="07:00">7h</option>
+              <option value="08:00">8h</option>
+              <option value="09:00">9h</option>
+              <option value="10:00">10h</option>
+              <option value="11:00">11h</option>
+              <option value="13:00">13h</option>
+              <option value="14:00">14h</option>
+              <option value="15:00">15h</option>
+              <option value="16:00">16h</option>
+              <option value="17:00">17h</option>
+              <option value="18:00">18h</option>
+              <option value="19:00">19h</option>
+              <option value="20:00">20h</option>
+              <option value="21:00">21h</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="observacoes">Observações (opcional, até 200 caracteres)</label>
+            <textarea id="observacoes" name="observacoes" maxlength="200"></textarea>
+          </p>
+
+          <button type="submit">Reservar</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <section id="sobre" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Sobre</h2>
+      <p>O AgendaLab ajuda estudantes a conhecer os laboratórios e solicitar reservas de horário para atividades acadêmicas.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>AgendaLab, 2026, IFC Campus Concórdia. Grupo 2: Felipe Gustavo Bordignon, Matheus Augusto Filippi Polinski, Pietro Verzeletti Martiori e Rômulo Cauã Fontana Perin.</p>
+  </footer>
+</body>
+</html>

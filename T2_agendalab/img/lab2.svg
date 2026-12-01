@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">LAB2</title>
+  <desc id="descricao">Sala colaborativa com mesas em grupos e um espaço central livre.</desc>
+  <rect width="720" height="400" fill="#edf2ee"/>
+  <rect x="42" y="35" width="636" height="330" rx="18" fill="#fffdf8" stroke="#718477" stroke-width="4"/>
+  <rect x="66" y="62" width="588" height="48" rx="8" fill="#e6e5d9"/>
+  <text x="360" y="93" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#46554a">Área de trabalho em grupo</text>
+  <g fill="#d5b989" stroke="#776344" stroke-width="4">
+    <rect x="84" y="150" width="218" height="72" rx="10"/>
+    <rect x="418" y="150" width="218" height="72" rx="10"/>
+    <rect x="84" y="270" width="218" height="58" rx="10"/>
+    <rect x="418" y="270" width="218" height="58" rx="10"/>
+  </g>
+  <g fill="#476b7d" stroke="#29495a" stroke-width="4">
+    <rect x="121" y="164" width="62" height="43" rx="4"/>
+    <rect x="212" y="164" width="62" height="43" rx="4"/>
+    <rect x="454" y="164" width="62" height="43" rx="4"/>
+    <rect x="545" y="164" width="62" height="43" rx="4"/>
+  </g>
+  <g fill="#b7c8b5" stroke="#59735e" stroke-width="4">
+    <circle cx="193" cy="245" r="18"/>
+    <circle cx="360" cy="175" r="18"/>
+    <circle cx="527" cy="245" r="18"/>
+  </g>
+  <rect x="317" y="213" width="86" height="75" rx="14" fill="#f3e1b5" stroke="#a27d3c" stroke-width="4"/>
+  <text x="360" y="342" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#42372f">Mesas compartilhadas e circulação ampla</text>
+</svg>
